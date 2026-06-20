@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/Main.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/timer/EggPreset.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/timer/TimerState.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/timer/TimerListener.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/timer/CountdownTimer.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/util/TimeFormatter.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/theme/RetroTheme.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/sound/SoundManager.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/ui/PresetPanel.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/ui/ControlPanel.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/ui/TimerDisplayPanel.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/ui/EggyTimerApp.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/ui/MainPanel.java</file>
+            <file>file:/C:/JavaProjects/EggyTimer/src/com/eggytimer/ui/EggMascotPanel.java</file>
+        </group>
+    </open-files>
+</project-private>
